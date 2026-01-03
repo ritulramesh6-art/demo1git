@@ -1,0 +1,6 @@
+private void newToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            form2 child = new form2();
+            child.MdiParent = this;
+            child.Show();
+        }
